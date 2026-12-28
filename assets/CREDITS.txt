@@ -1,0 +1,43 @@
+午后寻宝 / 猫之家 — Asset Credits & Licenses
+=============================================
+
+3D Cat Base Model
+-----------------
+Ragdoll Cat (CC0 1.0 Public Domain)
+Source: Mint free 3D models — https://mint.gg/free-3d-models/ragdoll-cat
+Catalog: https://github.com/mintdotgg/free-3d-models
+Modifications: custom rig & skin weights, new dark plumed tail, seal-bicolor saddle
+coat tint, ~34k weighted fur tufts, whiskers, eye catchlights and 14 procedural
+animation clips baked in Blender (tools/build_cat_model.py).
+
+Cat Vocal Recordings (real cat recordings, trimmed & converted to MP3)
+----------------------------------------------------------------------
+1. public/assets/audio/meow_1.mp3
+   Source: "Meow of a pleading cat.oga" — Heismark (Public domain)
+   https://commons.wikimedia.org/wiki/File:Meow_of_a_pleading_cat.oga
+
+2. public/assets/audio/meow_2.mp3
+   Source: "Meow.ogg" — The original uploader was Dcrosby at English Wikipedia (CC BY-SA 3.0)
+   https://commons.wikimedia.org/wiki/File:Meow.ogg
+   License: https://creativecommons.org/licenses/by-sa/3.0/
+
+3. public/assets/audio/meow_3.mp3
+   Source: "Audio file of cat meowing.ogg" — Yair Haklai (CC BY-SA 4.0)
+   https://commons.wikimedia.org/wiki/File:Audio_file_of_cat_meowing.ogg
+   License: https://creativecommons.org/licenses/by-sa/4.0/
+
+4. public/assets/audio/meow_4.mp3
+   Source: "Felis silvestris catus meows.ogg" — Tobias Puderer (CC BY-SA 3.0)
+   https://commons.wikimedia.org/wiki/File:Felis_silvestris_catus_meows.ogg
+   License: https://creativecommons.org/licenses/by-sa/3.0/
+
+5. public/assets/audio/purr.mp3
+   Source: "Purring and meowing.ogg" — Barvinok (CC BY-SA 3.0), purring segment used
+   https://commons.wikimedia.org/wiki/File:Purring_and_meowing.ogg
+   License: https://creativecommons.org/licenses/by-sa/3.0/
+
+Other Audio & Visuals
+---------------------
+Warm home music, bird calls, key jingles and UI sounds are synthesized at runtime
+with the Web Audio API. All furniture, textiles, room textures and 3D environment
+geometry are procedurally generated in Three.js for this project.
